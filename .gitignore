@@ -1,0 +1,12 @@
+# Large media stays local, not in git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.aac
+node_modules/
+renders/
+work/
