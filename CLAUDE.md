@@ -15,8 +15,10 @@ uses the user's accounts, or deletes the user's files.**
 - FFmpeg 6.1 (has loudnorm, ass/subtitles, drawtext), Node 22, Python 3.13
 - Whisper: `whisper <file> --model medium --word_timestamps True --output_format json`
   - Hindi/Urdu: `--model medium --language hi --word_timestamps True`
-  - Model weights download from `openaipublic.azureedge.net`. If that host is blocked, say so; do not
-    pretend a transcription happened.
+  - Model weights download from `openaipublic.azureedge.net` (allowed in the "Video studio (PERSONAL-)"
+    cloud environment; the medium model is ~1.5 GB, cached in ~/.cache/whisper). If that host is blocked,
+    say so; do not pretend a transcription happened.
+  - Use the "Video studio (PERSONAL-)" environment for new sessions: its setup script preinstalls Whisper and yt-dlp.
 - yt-dlp: `yt-dlp` (download only with the user's permission and only what they own or have rights to)
 - HyperFrames: `npx hyperframes init <name> --example blank --resolution portrait --non-interactive --skip-skills`,
   then `npx hyperframes check` and `npx hyperframes render` (uses the preinstalled Chromium; no Playwright install needed)
